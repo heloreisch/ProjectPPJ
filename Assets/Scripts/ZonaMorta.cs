@@ -5,9 +5,16 @@ public class ZonaMorta : MonoBehaviour
 {
     private void OnCollisionEnter(Collision collision)
     {
-        if (collision.gameObject.CompareTag("Player"))
+        if (collision.transform.root.CompareTag("Player"))
         {
-            GameManager.gm.GameOver();
+            if (GameManager.gm != null)
+            {
+                GameManager.gm.GameOver();
+            }
+            else
+            {
+                Debug.LogError("GameManager não encontrado na cena!");
+            }
         }
     }
 }
