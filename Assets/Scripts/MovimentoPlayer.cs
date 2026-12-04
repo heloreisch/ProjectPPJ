@@ -20,15 +20,19 @@ public class MovimentoPlayer : MonoBehaviour
     {
         if (rb == null) return;
 
-        Vector3 velocity = rb.velocity;
-        velocity.z = forwardSpeed;
-        rb.velocity = velocity;
+        rb.velocity = new Vector3(
+            rb.velocity.x,
+            rb.velocity.y,
+            forwardSpeed
+        );
     }
 
     public void AtivarSpeed(float aumento, float duracao)
     {
         if (efeitoSpeed != null)
+        {
             StopCoroutine(efeitoSpeed);
+        }
 
         efeitoSpeed = StartCoroutine(
             SpeedTemporario(aumento, duracao)
@@ -36,7 +40,8 @@ public class MovimentoPlayer : MonoBehaviour
     }
 
     private IEnumerator SpeedTemporario(
-        float aumento, float duracao)
+        float aumento,
+        float duracao)
     {
         forwardSpeed = velocidadeNormal + aumento;
 
