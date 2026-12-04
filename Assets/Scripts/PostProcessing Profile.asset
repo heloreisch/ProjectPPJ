@@ -21,7 +21,7 @@ MonoBehaviour:
     value: 3
   threshold:
     overrideState: 1
-    value: 1
+    value: 1.5
   softKnee:
     overrideState: 1
     value: 0.5
@@ -36,7 +36,7 @@ MonoBehaviour:
     value: 0
   color:
     overrideState: 1
-    value: {r: 0, g: 0.9607843, b: 0.8980392, a: 1}
+    value: {r: 0.9607843, g: 0, b: 0.21904387, a: 1}
   fastMode:
     overrideState: 0
     value: 0
