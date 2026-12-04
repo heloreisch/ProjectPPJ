@@ -10,15 +10,17 @@ Material:
   m_Name: teste
   m_Shader: {fileID: 46, guid: 0000000000000000f000000000000000, type: 0}
   m_Parent: {fileID: 2100000, guid: d9f786cefd034fa449e908098b7dcc55, type: 2}
-  m_ModifiedSerializedProperties: 2
+  m_ModifiedSerializedProperties: 18
   m_ValidKeywords:
+  - _ALPHAPREMULTIPLY_ON
   - _EMISSION
   m_InvalidKeywords: []
   m_LightmapFlags: 2
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
+  m_CustomRenderQueue: 3000
+  stringTagMap:
+    RenderType: Transparent
   disabledShaderPasses: []
   m_LockedProperties: 
   m_SavedProperties:
@@ -26,8 +28,11 @@ Material:
     m_TexEnvs: []
     m_Ints: []
     m_Floats:
+    - _DstBlend: 10
     - _Glossiness: 0.628
     - _Metallic: 0.759
+    - _Mode: 3
+    - _ZWrite: 0
     m_Colors:
     - _Color: {r: 1, g: 0.5801887, b: 0.7100273, a: 1}
     - _EmissionColor: {r: 1, g: 0.6745283, b: 0.88002217, a: 1}
